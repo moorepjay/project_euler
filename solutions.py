@@ -1,3 +1,16 @@
+# Problem 2: Even FIbonacci Numbers
+seq = [1,2]
+
+while seq[-1] < 4000000:
+    fib = seq[-2] + seq[-1]
+    if seq[-1] > 4000000:
+        break
+    seq.append(fib)
+
+final_fibs = [num for num in seq if num % 2 == 0]
+print(sum(final_fibs))
+
+
 # Problem 1: Multiples of 3 or 5
 import time
 
